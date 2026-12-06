@@ -77,3 +77,10 @@ Status: **audit selesai; perubahan on-page landing sudah di-commit (`df7eb15`) d
 1. Commit working copy (termasuk logo/testimoni yang sudah live) lalu `git push origin main`.
 2. Ikuti [`DEPLOYMENT.md`](../DEPLOYMENT.md) (build image manual di VPS 1; tidak ada webhook/Coolify).
 3. Setelah live: `curl -s https://fscomp.id | grep -o '<title>[^<]*'` untuk cek, lalu di Search Console minta pengindeksan ulang URL `https://fscomp.id/`.
+
+## 7. Update 2026-12-06 — rating Google FS Comp naik jadi 4,9
+
+- Menurut owner, rating Google Maps FS Comp sekarang **4,9** (sebelumnya 4,8 dari 124 ulasan pada audit 17 Sep). Jumlah ulasan terbaru **belum diketahui** — jangan menulis angkanya sebelum dicek di profil.
+- Landing: stat "Rating Google" di `app/LandingPage.tsx` (konstanta `STATS`) diubah dari `4.8` ke `4.9`. Itu satu-satunya tempat rating tampil di kode; tidak ada `aggregateRating` di JSON-LD.
+- Angka "4,8 / 124 ulasan" di `AUDIT-DAN-REKOMENDASI.md`, `STRATEGI-DAMPAK-PENJUALAN.md`, dan `PANDUAN-GOOGLE-BUSINESS-PROFILE.md` adalah data historis per 17 Sep 2026; sengaja tidak diubah.
+- Kalau rating berubah lagi, ubah satu baris `STATS` itu lalu deploy ulang (lihat `DEPLOYMENT.md`).

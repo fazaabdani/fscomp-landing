@@ -56,7 +56,7 @@ type Stat = { value: string; suffix?: string; label: string; href?: string };
 
 const STATS: Stat[] = [
   { value: '10', label: 'Pemeriksaan QC' },
-  { value: '4.8', suffix: '★', label: 'Rating Google', href: GMAPS_URL },
+  { value: '4.9', suffix: '★', label: 'Rating Google', href: GMAPS_URL },
   { value: 'LIVE', label: 'Stok & harga terbaru', href: CATALOG_URL },
 ];
 
